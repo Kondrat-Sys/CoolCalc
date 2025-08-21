@@ -1,0 +1,13 @@
+<resources>
+    <string name="app_name">Test2</string>
+    <string name="logo_text">Калькулятор</string>
+    <string name="hint_1">Первое число</string>
+    <string name="hint_2">Второе число</string>
+    <string name="asubb">a - b</string>
+    <string name="a_x_b">a x b</string>
+    <string name="aplusb">a + b</string>
+    <string name="adivb">a / b</string>
+    <string name="aexpb">(a)^b</string>
+    <string name="textResult">Результат:  </string>
+    <string name="erEmptyField">Ошибка: поля пустые </string>
+</resources>
